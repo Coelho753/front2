@@ -1,0 +1,155 @@
+:root {
+  --nav-bg: #ac0909;
+  --nav-text: #ffffff;
+}
+
+/* RESET */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, Arial;
+  background: linear-gradient(180deg, #db4d4d, #e42c2c);
+  color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  background: var(--nav-bg);
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 60px;
+}
+
+.menu { margin-left: auto; display: flex; gap: 12px; }
+.navlink { color: white; font-weight: 700; }
+
+/* PARA MOBILE */
+@media(max-width: 420px) {
+  .nav { margin-bottom: 40px; }
+}
+
+/* TITLES */
+h2 { margin-top: 40px; margin-bottom: 15px; }
+
+/* POST-ITS */
+.postit {
+  background: #fcfbf4;
+  color: #333;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 18px 28px rgba(0, 0, 0, 0.25);
+  margin: auto;
+}
+
+/* POST-ITS ANIMADOS */
+.animated-section {
+  animation: float 4s ease-in-out infinite;
+  box-shadow: 0 18px 28px rgba(252, 80, 80, 0.281);
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-10px) rotate(-1deg); }
+  100% { transform: translateY(0) rotate(-2deg); }
+}
+
+/* POST-IT DE UPLOAD */
+.upload-postit {
+  margin-bottom: 30px;
+  margin-top: 20px;
+  background: #fcfbf4;
+}
+
+/* MAIN POST-IT DO INÍCIO */
+.main-postit {
+  text-align: center;
+  background: #fcfbf4;
+}
+
+/* TIMER */
+.subtitle strong {
+  font-size: 32px;
+  color: white;
+  text-shadow: 0 0 8px rgba(255,255,255,0.5);
+}
+
+/* UPLOAD FORM */
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.file-input, .msg-input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* BOTÃO */
+.btn {
+  padding: 10px 14px;
+  background: #ff5050;
+  color: white;
+  font-weight: 700;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* GALERIA */
+.gallery { display: flex; flex-direction: column; gap: 12px; }
+.main { height: 320px; border-radius: 12px; overflow: hidden; position: relative; }
+.main img { width: 100%; height: 100%; object-fit: cover; }
+.img-overlay {
+  position: absolute; bottom: 12px; left: 12px;
+  font-weight: 800; color: white;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+.thumb {
+  height: 100px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.thumb-overlay {
+  position: absolute; bottom: 6px; left: 6px;
+  color: white; font-size: 13px;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.6);
+}
+
+/* MOBILE */
+@media(max-width: 420px){
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .main { height: 240px; }
+}
+
+/* TIMER PRETO ESTILOSO */
+.timer-box {
+  color: black;
+  padding: 18px 22px;
+  border-radius: 12px;
+  display: inline-block;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 0 0 6px rgba(255,255,255,0.4);
+  margin-top: 10px;
+}
+
